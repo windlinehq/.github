@@ -1,6 +1,6 @@
 ![Windline](./header.png)
 
-Windline is a malleable plugin runtime for building agents, built with Bun and TypeScript. Core loads plugins, matches scopes defined in `@windline/sdk`, and carries events. Plugins own their behavior and data.
+Windline is a malleable plugin runtime for building agents, built with Bun and TypeScript.
 
 ## Install
 

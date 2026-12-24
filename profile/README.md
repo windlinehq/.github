@@ -4,7 +4,7 @@ Windline is a malleable plugin runtime for building agents, built with Bun and T
 
 ## Install
 
-Requires Git and [Bun](https://bun.sh/).
+Requires Git and [Bun](https://bun.sh/) 1.4.0 or newer.
 
 macOS and Linux:
 
